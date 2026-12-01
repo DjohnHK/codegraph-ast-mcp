@@ -1,8 +1,9 @@
 # codegraph-ast-mcp
 
-[![CI](https://github.com/DjohnHK/codegraph-ast-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/DjohnHK/codegraph-ast-mcp/actions/workflows/ci.yml)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776ab.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![MCP 2024-11-05](https://img.shields.io/badge/MCP-2024--11--05-7c3aed)](https://modelcontextprotocol.io)
+[![Code Style: Ruff](https://img.shields.io/badge/code%20style-ruff-261230.svg)](https://github.com/astral-sh/ruff)
 
 **Polyglot Native C Tree-sitter Call-Graph, Cross-Stack HTTP Route Linker, Reverse BFS Blast-Radius Analyzer, and Surgical AST Context Slicing MCP Server for AI Coding Agents.**
 
